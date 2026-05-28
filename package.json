@@ -1,0 +1,12 @@
+{
+  "name": "ods06",
+  "version": "1.0.0",
+  "description": "ODS 06 - Agua Limpia y Saneamiento",
+  "scripts": {
+    "build:css": "tailwindcss -i ./static/css/input.css -o ./static/css/output.css",
+    "watch:css": "tailwindcss -i ./static/css/input.css -o ./static/css/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.4"
+  }
+}

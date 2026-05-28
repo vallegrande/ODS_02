@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv-1/
+*.egg-info/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
